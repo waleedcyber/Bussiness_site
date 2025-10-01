@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - IBY Alpha Tech</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f7fb;
+      color: #333;
+    }
+    header {
+      background: #222;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+    h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+    .contact-container {
+      max-width: 1000px;
+      margin: 2rem auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      padding: 1rem;
+    }
+    .contact-form, .contact-info {
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .contact-form h2, .contact-info h2 {
+      margin-bottom: 1rem;
+      color: #0066cc;
+    }
+    .contact-form label {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: bold;
+    }
+    .contact-form input, .contact-form textarea {
+      width: 100%;
+      padding: 0.8rem;
+      margin-bottom: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+    .contact-form button {
+      background: #0066cc;
+      color: white;
+      padding: 0.8rem 1.5rem;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+    .contact-form button:hover {
+      background: #004c99;
+    }
+    .contact-info p {
+      margin: 0.5rem 0;
+    }
+    .contact-info a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+    @media (max-width: 768px) {
+      .contact-container {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Contact IBY Alpha Tech</h1>
+    <p>We’d love to hear from you!</p>
+  </header>
+
+  <div class="contact-container">
+    <!-- Contact Form (Formspree) -->
+    <div class="contact-form">
+      <h2>Send us a message</h2>
+      <form action="https://formspree.io/f/yourFormID" method="POST">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Your Email</label>
+        <input type="email" id="email" name="_replyto" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="6" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+
+    <!-- Direct Contact Info -->
+    <div class="contact-info">
+      <h2>Direct Contact</h2>
+      <p><strong>Email:</strong> <a href="mailto:support@ibyalphatech.com">support@ibyalphatech.com</a></p>
+      <p><strong>Phone:</strong> <a href="tel:+2348012345678">+234 801 234 5678</a></p>
+      <p><strong>Office:</strong> Abuja, Nigeria</p>
+      <p><strong>Business Hours:</strong> Mon - Sat: 9AM - 6PM</p>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 IBY Alpha Tech. All rights reserved.</p>
+  </footer>
+</body>
+</html>

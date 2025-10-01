@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Business Name</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #4f46e5, #9333ea);
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      animation: fadeIn 2s ease-in-out;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #333;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 1rem;
+      transition: background 0.3s;
+    }
+    nav a:hover {
+      background: #4f46e5;
+    }
+    .section {
+      padding: 3rem 1rem;
+      max-width: 1000px;
+      margin: auto;
+      background: white;
+      margin-bottom: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      animation: slideUp 1s ease-in-out;
+    }
+    .section h2 {
+      margin-top: 0;
+      color: #4f46e5;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes slideUp {
+      from { transform: translateY(50px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+    .logo {
+      max-width: 150px;
+      margin: 1rem auto;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <!-- Replace this src with your own logo file path -->
+    <img src="logo.png" alt="Your Logo" class="logo" />
+    <h1>Your Business Name</h1>
+    <p>Your tagline or motto here</p>
+  </header>
+
+  <nav>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="portfolio.html">Portfolio</a>e
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <section id="about" class="section">
+    <h2>About Us</h2>
+    <p>Describe your business here. Talk about your mission, values, and what makes you unique.</p>
+  </section>
+
+  <section id="services" class="section">
+    <h2>Our Services</h2>
+    <p>List and describe your services here. Make it professional and engaging.</p>
+  </section>
+
+  <section id="portfolio" class="section">
+    <h2>Portfolio</h2>
+    <p>Showcase your work, past projects, or customer testimonials here.</p>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact us</h2>
+    <p> Our Official <a href="">Website</a></p>
+    <p>Email: <a href="mailto:my@email.com">my@email.com</a></p>
+    <p>Phone: +123 456 789</p>
+    <p>WhatsApp: <a href="https://wa.me/+2348138518744" target="_blank">Chat with us</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Your Business Name. All rights reserved.</p>
+  </footer>
+</body>
+</html>
