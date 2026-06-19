@@ -1,9 +1,79 @@
+nav a:hover, nav a.active {
+  color: var(--white);
+  background: rgba(255, 255, 255, 0.1);
+}
+nav ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  gap: 20px;
+  padding: 0;
+}
+nav a {
+  color: rgba(255, 255, 255, 0.8);
+  font-weight: 500;
+  padding: 0.5rem 2rem;
+  border-radius: 20px;
+}
+:root {
+  --primary: #0d1b2a;
+  --secondary: #1b9aaa;
+  --accent: #4f46e5;
+  --light: #f5f5f5;
+  --white: #ffffff;
+  --text-dark: #333333;
+  --text-light: #666666;
+  --transition: all 0.3s ease;
+  --shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  --shadow-hover: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+.logo img {
+  height: 60px;
+  width: auto;
+}
+header {
+  background: var(--primary);
+  color: var(--white);
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+/* Layout */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.logo img {
+  height: 40px;
+  width: auto;
+}
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: var(--light);
+  color: var(--text-dark);
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+
 .portfolio {
   text-align: center;
   padding: 3rem 2rem;
 }
 
 .portfolio-grid {
+  align-items: center;
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 2rem;
